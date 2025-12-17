@@ -1,33 +1,32 @@
 // import HomePage from "./Components/Ui/homePage";
-'use client';
-
-import { useState } from "react";
-
+// import { defineQuery } from "next-sanity";
+// import { sanityFetch } from "../lib/sanity/live";
+// const Programs_Qurery = defineQuery(`*[title != null]{title , description}`);
+// import { getCourses } from "@/lib/sanity/courses";
 
 export default function Home() {
-  const [msg,  setMsg] = useState("");
-  const callApi = async()=>{
-    const result = await fetch("/api/hello")
-    console.log("result is : ", result);
-    const data = await result.json()
-    console.log("data is : ", data);
-    setMsg(`${data.message}`);
-  }
-
-  const test=()=>{
-    console.log("Testing the button");
-  }
+  // const data = await getCourses();
+  // const data = await fetch("/api/hello");
+  // console.log(data)
+  // const callApi = async()=>{
+  //   const result = await fetch("/api/sanity")
+  //   console.log("result is : ", result);
+  //   // const data = await result.json()
+  //   // console.log("data is : ", data);
+  // 
   return (
-    <>Landing Page!
-    <br />
-    <button onClick={callApi} className="border p-5 rounded-2xl hover:bg-white hover:text-black"> Call Api</button>
-    <br />
-    <button onClick={test} className="border p-5 rounded-2xl hover:bg-white hover:text-black"> Test btn</button>
-    <br />
-    <p>{msg}</p>
+    <>
+      <br />
+      hey!
+      <br />
+      <button className="border rounded-2xl p-5"> Call API</button>
+      {/* <div className="flex flex-col gap-3">
+        {data.map((course : any , idx :any) => (
+          <div className="" key={idx}>
+          <span>{course.title}</span> <span>{`+ ${course.description}`}</span>
+          </div>
+        ))}
+      </div> */}
     </>
   );
 }
-
-
-
