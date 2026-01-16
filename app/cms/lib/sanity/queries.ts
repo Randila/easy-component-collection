@@ -1,11 +1,11 @@
 import { defineQuery } from "next-sanity";
 
-export const Programs_Qurery = defineQuery(`*[title != null]{title , description}`);
+export const Programs_Qurery = defineQuery(`*[_type == "program"]|order(_createdAt asc){title}`);
 
-export const Demo_Course_Query = defineQuery(`*[title == "Beyond Basics with Python"]{
+export const Demo_Course_Query = defineQuery(`*[_type == "program"]{
   title,
     subheading,
-    "Bg-img" : Background_Image.asset._ref,
+    "bg_img" : Background_Image.asset._ref,
     "Bg-img-url" : Background_Image.asset->url,
     "slug": slug.current,
     Lesson_Content,

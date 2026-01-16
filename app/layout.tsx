@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
-import { SanityLive } from "../lib/sanity/live"; 
+import { SanityLive } from "./cms/lib/sanity/live";
 
 const poppins = Poppins({
   variable: "--font-poppins",
