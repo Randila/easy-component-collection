@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones Pro",
+    "description": "Premium noise-cancelling wireless headphones with 30-hour battery life",
+    "category": "Electronics",
+    "price": 149.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 2,
+    "title": "Organic Coffee Beans",
+    "description": "Single-origin Ethiopian coffee beans freshly roasted, medium dark roast",
+    "category": "Food & Beverage",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b3f7?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 3,
+    "title": "Minimalist Watch",
+    "description": "Sleek stainless steel watch with Swiss quartz movement",
+    "category": "Fashion",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1523170335684-f1b0248e7c11?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 4,
+    "title": "Yoga Mat Premium",
+    "description": "Non-slip eco-friendly yoga mat with carrying strap and alignment markers",
+    "category": "Sports & Fitness",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 5,
+    "title": "Portable Phone Charger",
+    "description": "20000mAh fast-charging power bank with dual USB ports",
+    "category": "Electronics",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 6,
+    "title": "Canvas Backpack",
+    "description": "Durable waxed canvas backpack with leather accents, perfect for travel",
+    "category": "Fashion",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 7,
+    "title": "Ceramic Coffee Mug Set",
+    "description": "Set of 4 handcrafted ceramic mugs, dishwasher safe",
+    "category": "Home & Kitchen",
+    "price": 44.99,
+    "image": "https://images.unsplash.com/photo-1517668808822-9ebb02ae2a0e?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 8,
+    "title": "Bluetooth Speaker Compact",
+    "description": "Waterproof portable speaker with 12-hour battery and 360° sound",
+    "category": "Electronics",
+    "price": 69.99,
+    "image": "https://images.unsplash.com/photo-1589003077984-894e133814c9?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 9,
+    "title": "Plant-Based Protein Powder",
+    "description": "Vegan protein powder with vanilla flavor, 25g protein per serving",
+    "category": "Food & Beverage",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1622345158707-77751e582b2e?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 10,
+    "title": "Desk Lamp LED",
+    "description": "Adjustable LED desk lamp with 5 brightness levels and USB charging port",
+    "category": "Home & Kitchen",
+    "price": 54.99,
+    "image": "https://images.unsplash.com/photo-1565636192335-14c46fa1120d?w=500&h=500&fit=crop"
+  }
+]

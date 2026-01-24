@@ -28,3 +28,7 @@ body {
   background: var(--background);
   color: var(--foreground);
 }
+
+div{
+  @apply bg-white text-black;
+}
