@@ -1,6 +1,23 @@
 import { defineQuery } from "next-sanity";
 
-export const Programs_Qurery = defineQuery(`*[_type == "program"]|order(_createdAt asc){title}`);
+export const Programs_Qurery = defineQuery(`*[_type == "program"]|order(_createdAt asc){
+  title,
+  Subheading,
+  "slug" : slug.current,
+  Discounted_Price,
+  Actual_Price,
+  }`);
+
+export const get_single_course =(slug:string)=>{
+  const query = defineQuery(`*[_type == "program" && slug.current == '${slug}']|order(_createdAt asc)[0]{
+  title,
+  Subheading,
+  "slug" : slug.current,
+  Discounted_Price,
+  Actual_Price,
+  }`)
+  return query;
+}
 
 export const Demo_Course_Query = defineQuery(`*[_type == "program"]{
   title,
