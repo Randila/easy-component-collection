@@ -3,7 +3,6 @@
 // import { NextResponse } from "next/server";
 // import Stripe from "stripe";
 
-
 // export async function POST(req: Request) {
 //     let body;
 //     let headerList;
@@ -39,6 +38,7 @@
 //     }
 // }
 
+import resend from "@/app/lib/resend";
 import { stripe } from "@/app/lib/stripe";
 import Stripe from "stripe";
 
@@ -56,7 +56,7 @@ export async function POST(req: Request) {
     event = stripe.webhooks.constructEvent(
       body,
       signature,
-      process.env.STRIPE_WEBHOOK_SECRET!
+      process.env.STRIPE_WEBHOOK_SECRET!,
     );
   } catch (err) {
     console.error("Webhook verification failed:", err);
@@ -67,10 +67,27 @@ export async function POST(req: Request) {
   if (event.type === "checkout.session.completed") {
     const session = event.data.object as Stripe.Checkout.Session;
 
+    // const formData = session.metadata?.registrationData ? JSON.parse(session.metadata.registrationData) : null;
+
     console.log("✅ Payment successful");
+    // console.log("Form Data :",formData);
     console.log("Metadata:", session.metadata);
     console.log("Customer email:", session.customer_details?.email);
-    console.log("Payment Currency : ", session.currency );
+    console.log("Payment Currency : ", session.currency);
+    try {
+      const { data, error } = await resend.emails.send({
+        from: "Acme <onboarding@resend.dev>",
+        to: ["workingrandila@gmail.com"],
+        subject: "body.subject",
+        html: "<p>Hello World </p>",
+      });
+      if (error) {
+        return Response.json({ error }, { status: 500 });
+      }
+      return Response.json({ data });
+    } catch (error) {
+      return Response.json({ error: "error" });
+    }
   }
 
   // ✅ VERY IMPORTANT

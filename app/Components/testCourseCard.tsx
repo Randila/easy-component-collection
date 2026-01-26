@@ -1,10 +1,23 @@
 "use client";
 
+const testData = 
+   { email: "testEmail",
+    parentFirst: "testPARFirst",
+    parentLast: "testPARLast",
+    phone: "phone",
+    studentFirst: "studentFirst",
+    studentLast: "studentLast",
+    age: "12",
+    codingLevel: "beginner",
+    course: "test-slug",
+    location: "colombo",}
+  
+
 const handlePurchase = async (slug: string) => {
   const res = await fetch("/api/order", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ productSlug: slug }),
+    body: JSON.stringify({ productSlug: slug  , testData : testData}),
   });
 
   const urlData = await res.json();

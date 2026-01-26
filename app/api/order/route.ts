@@ -4,6 +4,18 @@ import { productData } from "@/data/products";
 
 export async function POST(req: Request) {
   let body;
+  // const testData = [
+  //  { email: "testEmail",
+  //   parentFirst: "testPARFirst",
+  //   parentLast: "testPARLast",
+  //   phone: "phone",
+  //   studentFirst: "studentFirst",
+  //   studentLast: "studentLast",
+  //   age: "12",
+  //   codingLevel: "beginner",
+  //   course: "test-slug",
+  //   location: "colombo",}
+  // ] 
   try {
     body = await req.json();
     // body = productData;
@@ -11,7 +23,7 @@ export async function POST(req: Request) {
     return new Response("Invalid JSON", { status: 400 });
   }
 
-  const { productSlug } = body;
+  const { productSlug , testData } = body;
   if (!productSlug) {
     return new Response("Missing productId", { status: 400 });
   }
@@ -45,15 +57,16 @@ export async function POST(req: Request) {
     metadata: {
       courseTitle : data.title,
       coursePrice : data.Discounted_Price,
-      email:"test",
-      firstNameParent :"test",
-      lastNameParent :"test",
-      phoneNumber :"test",
-      firstNameStudent :"test",
-      lastNameStudent :"test",
-      studentAge :"test",
-      previousKnowledge :"test",
-      studentLocation :"test",
+      testData:JSON.stringify(testData),
+      // firstNameParent :JSON.stringify(testData.testPARFirst),
+      // lastNameParent :JSON.stringify(testData.testPARLast),
+      // phoneNumber :JSON.stringify(testData.phone),
+      // firstNameStudent :JSON.stringify(testData.studentFirst),
+      // lastNameStudent :JSON.stringify(testData.studentLast),
+      // studentAge :JSON.stringify(testData.age),
+      // previousKnowledge :JSON.stringify(testData.codingLevel),
+      // studentLocation :JSON.stringify(testData.course),
+      // location : JSON.stringify(testData.location)
     },
     success_url: "http://localhost:3000/success",
     cancel_url: "http://localhost:3000/failure",
